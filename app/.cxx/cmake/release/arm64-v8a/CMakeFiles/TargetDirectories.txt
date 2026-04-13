@@ -1,0 +1,3 @@
+F:/app1/ncnn-android-yolov8-main/ncnn-android-yolov8/app/.cxx/cmake/release/arm64-v8a/CMakeFiles/yolov8ncnn.dir
+F:/app1/ncnn-android-yolov8-main/ncnn-android-yolov8/app/.cxx/cmake/release/arm64-v8a/CMakeFiles/edit_cache.dir
+F:/app1/ncnn-android-yolov8-main/ncnn-android-yolov8/app/.cxx/cmake/release/arm64-v8a/CMakeFiles/rebuild_cache.dir

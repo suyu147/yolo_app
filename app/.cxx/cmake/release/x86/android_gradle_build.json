@@ -1,0 +1,68 @@
+{
+  "stringTable": {
+    "0": "F:/app1/ncnn-android-yolov8-main/ncnn-android-yolov8/app/.cxx/cmake/release/x86",
+    "1": "--target=i686-none-linux-android24 --gcc-toolchain=F:/androidsdk/ndk/21.0.6113669/toolchains/llvm/prebuilt/windows-x86_64 --sysroot=F:/androidsdk/ndk/21.0.6113669/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dyolov8ncnn_EXPORTS -isystem F:/app1/ncnn-android-yolov8-main/ncnn-android-yolov8/app/src/main/jni/ncnn-20220420-android-vulkan/x86/include/ncnn -isystem F:/app1/ncnn-android-yolov8-main/ncnn-android-yolov8/app/src/main/jni/opencv-mobile-4.5.1-android/sdk/native/jni/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -O2 -DNDEBUG -fPIC -fno-rtti -fno-exceptions -std=gnu++11"
+  },
+  "buildFiles": [
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\ncnn-20220420-android-vulkan\\x86\\lib\\cmake\\glslangTargets.cmake",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\ncnn-20220420-android-vulkan\\x86\\lib\\cmake\\OGLCompilerTargets-release.cmake",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\opencv-mobile-4.5.1-android\\sdk\\native\\jni\\OpenCVConfig.cmake",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\ncnn-20220420-android-vulkan\\x86\\lib\\cmake\\OSDependentTargets.cmake",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\ncnn-20220420-android-vulkan\\x86\\lib\\cmake\\ncnn\\ncnn.cmake",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\ncnn-20220420-android-vulkan\\x86\\lib\\cmake\\SPIRVTargets-release.cmake",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\opencv-mobile-4.5.1-android\\sdk\\native\\jni\\OpenCVConfig-version.cmake",
+    "F:\\androidsdk\\ndk\\21.0.6113669\\build\\cmake\\platforms.cmake",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\opencv-mobile-4.5.1-android\\sdk\\native\\jni\\abi-x86\\OpenCVConfig.cmake",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\ncnn-20220420-android-vulkan\\x86\\lib\\cmake\\glslangTargets-release.cmake",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\ncnn-20220420-android-vulkan\\x86\\lib\\cmake\\ncnn\\ncnn-release.cmake",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\CMakeLists.txt",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\opencv-mobile-4.5.1-android\\sdk\\native\\jni\\abi-x86\\OpenCVModules-release.cmake",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\ncnn-20220420-android-vulkan\\x86\\lib\\cmake\\OGLCompilerTargets.cmake",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\ncnn-20220420-android-vulkan\\x86\\lib\\cmake\\OSDependentTargets-release.cmake",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\opencv-mobile-4.5.1-android\\sdk\\native\\jni\\abi-x86\\OpenCVModules.cmake",
+    "F:\\androidsdk\\ndk\\21.0.6113669\\build\\cmake\\android.toolchain.cmake",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\ncnn-20220420-android-vulkan\\x86\\lib\\cmake\\ncnn\\ncnnConfig.cmake",
+    "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\ncnn-20220420-android-vulkan\\x86\\lib\\cmake\\SPIRVTargets.cmake"
+  ],
+  "cleanCommands": [
+    "F:\\androidsdk\\cmake\\3.10.2.4988404\\bin\\ninja.exe -C \"F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\.cxx\\cmake\\release\\x86\" clean"
+  ],
+  "buildTargetsCommand": "F:\\androidsdk\\cmake\\3.10.2.4988404\\bin\\ninja.exe -C \"F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\.cxx\\cmake\\release\\x86\" {LIST_OF_TARGETS_TO_BUILD}",
+  "libraries": {
+    "yolov8ncnn-Release-x86": {
+      "buildCommand": "F:\\androidsdk\\cmake\\3.10.2.4988404\\bin\\ninja.exe -C \"F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\.cxx\\cmake\\release\\x86\" yolov8ncnn",
+      "buildType": "release",
+      "toolchain": "1893953306",
+      "abi": "x86",
+      "artifactName": "yolov8ncnn",
+      "files": [
+        {
+          "src": "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\yolov8ncnn.cpp",
+          "flagsOrdinal": 1,
+          "workingDirectoryOrdinal": 0
+        },
+        {
+          "src": "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\yolo.cpp",
+          "flagsOrdinal": 1,
+          "workingDirectoryOrdinal": 0
+        },
+        {
+          "src": "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\src\\main\\jni\\ndkcamera.cpp",
+          "flagsOrdinal": 1,
+          "workingDirectoryOrdinal": 0
+        }
+      ],
+      "headers": [],
+      "output": "F:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\build\\intermediates\\cmake\\release\\obj\\x86\\libyolov8ncnn.so"
+    }
+  },
+  "toolchains": {
+    "1893953306": {
+      "cppCompilerExecutable": "F:\\androidsdk\\ndk\\21.0.6113669\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

@@ -1,0 +1,5 @@
+ninja: Entering directory `F:\app1\ncnn-android-yolov8-main\ncnn-android-yolov8\app\.cxx\cmake\debug\arm64-v8a'
+[1/4] Building CXX object CMakeFiles/yolov8ncnn.dir/ndkcamera.cpp.o
+[2/4] Building CXX object CMakeFiles/yolov8ncnn.dir/yolov8ncnn.cpp.o
+[3/4] Building CXX object CMakeFiles/yolov8ncnn.dir/yolo.cpp.o
+[4/4] Linking CXX shared library F:\app1\ncnn-android-yolov8-main\ncnn-android-yolov8\app\build\intermediates\cmake\debug\obj\arm64-v8a\libyolov8ncnn.so

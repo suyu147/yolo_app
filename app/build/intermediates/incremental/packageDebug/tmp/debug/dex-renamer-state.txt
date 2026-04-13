@@ -1,0 +1,7 @@
+#Mon Apr 13 13:18:18 CST 2026
+base.0=F\:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\out\\classes.dex
+path.1=classes.dex
+renamed.1=classes2.dex
+path.0=classes.dex
+renamed.0=classes.dex
+base.1=F\:\\app1\\ncnn-android-yolov8-main\\ncnn-android-yolov8\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\out\\classes.dex

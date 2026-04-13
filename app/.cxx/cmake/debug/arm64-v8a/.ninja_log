@@ -1,0 +1,9 @@
+# ninja log v5
+0	14	0	clean	3946c07c08b50e64
+0	15	0	clean	3946c07c08b50e64
+0	17	0	clean	3946c07c08b50e64
+0	15	0	clean	3946c07c08b50e64
+18	1193	797760688	CMakeFiles/yolov8ncnn.dir/ndkcamera.cpp.o	c1f27bf30db232b4
+2	1215	797760688	CMakeFiles/yolov8ncnn.dir/yolov8ncnn.cpp.o	bddd9e7ccc99657f
+9	1368	797760688	CMakeFiles/yolov8ncnn.dir/yolo.cpp.o	6f8618a4daa8db18
+1369	2584	797760689	F:/app1/ncnn-android-yolov8-main/ncnn-android-yolov8/app/build/intermediates/cmake/debug/obj/arm64-v8a/libyolov8ncnn.so	76578797de6559fe
